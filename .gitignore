@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables (JANGAN di-commit!)
+.env
+
+# Database file (backup secara terpisah)
+videotube.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
